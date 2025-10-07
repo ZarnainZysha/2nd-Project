@@ -1,3 +1,3 @@
 # 2nd-Project
 <br>
-Author - SAFOORA FIRDOUS
+Author - SAFOORA FIRDOUS (Web Developer)
